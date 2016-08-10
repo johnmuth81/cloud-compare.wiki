@@ -6,8 +6,12 @@ We only use publicly available pricing data that can be retrieved without having
 Currently we support:
 
 * Amazon AWS (https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/index.json)
-* Google GPS (https://cloudpricingcalculator.appspot.com/static/data/pricelist.json)
+* Google GDesPS (https://cloudpricingcalculator.appspot.com/static/data/pricelist.json)
 
 We'd like to include Microsoft Azure, but we can't find a publicly available, machine-readable price list from them.
 
+# Design Notes
+
+* [[Data Model Design | data-model-design]]
+* [[Scrape and Ingest Design | ingest-design]]
 
