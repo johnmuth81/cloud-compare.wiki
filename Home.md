@@ -10,6 +10,10 @@ Currently we support:
 
 We'd like to include Microsoft Azure, but we can't find a publicly available, machine-readable price list from them.
 
+# Coding Style
+
+PEP8 - https://www.python.org/dev/peps/pep-0008/
+
 # Design Notes
 
 * [[Data Model Design | data-model-design]]
