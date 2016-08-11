@@ -14,4 +14,5 @@ We'd like to include Microsoft Azure, but we can't find a publicly available, ma
 
 * [[Data Model Design | data-model-design]]
 * [[Scrape and Ingest Design | ingest-design]]
+* [[Testing | testing-design ]]
 
