@@ -25,7 +25,13 @@ Since none of this is really big, SQL seems like a good answer.
 
 # Coding Style
 
-PEP8 - https://www.python.org/dev/peps/pep-0008/
+I have the typical love/hate relationship with coding style standards, but that's because I hate arguing about them.
+One of the benefits to starting your own open-source project is you don't have to argue with anyone. You just have to enforce them from day one and "that's just the way it is".
+
+Since enforcement tools already exist for these, we'll be adhering to these Python coding standards:
+
+* [PEP8](https://www.python.org/dev/peps/pep-0008/)- Coding Standard
+* [PEP257](https://www.python.org/dev/peps/pep-0257/) - Docstring Standard
 
 # Design Notes
 
